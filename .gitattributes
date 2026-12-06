@@ -1,0 +1,3 @@
+# Preserve the bytes checked by the frozen artifact tests.
+artifacts/*.json -text
+outputs/phase1/split_*.json -text

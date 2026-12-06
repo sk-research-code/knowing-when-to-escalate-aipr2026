@@ -1,0 +1,24 @@
+# Paths resolved locally by python -m scripts.prepare.
+__include__: [
+  '${ROOT}/third_party/rtdetr_upstream/rtdetrv2_pytorch/configs/rtdetrv2/rtdetrv2_r50vd_6x_coco.yml',
+]
+
+output_dir: ${ROOT}/runs/specialist/main
+
+num_classes: 48
+remap_mscoco_category: False   # labels in our JSON are already head indices 0..47
+
+PResNet:
+  pretrained: ${ROOT}/weights/backbone/ResNet50_vd_ssld_v2_pretrained_from_paddle.pth
+
+train_dataloader:
+  dataset:
+    img_folder: ${ROOT}/data/images/train2017/
+    ann_file: ${ROOT}/data/specialist/specialist_train.json
+
+# Checkpoint selection / convergence monitoring on a Specialist-train holdout.
+# NEVER val2017 (spec 5.4).
+val_dataloader:
+  dataset:
+    img_folder: ${ROOT}/data/images/train2017/
+    ann_file: ${ROOT}/data/specialist/specialist_holdout.json

@@ -1,0 +1,14 @@
+# Direct experiment dependencies recorded from the research environment (Python 3.10).
+# Install matched torch==2.6.0 / torchvision==0.21.0 separately for your CUDA/CPU platform.
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.6.1
+transformers==5.17.0
+pycocotools==2.0.11
+faster-coco-eval==1.8.0
+matplotlib==3.10.9
+Pillow==12.3.0
+PyYAML==6.0.3
+sentencepiece==0.2.0
+tensorboard==2.21.0
+pytest==9.1.1

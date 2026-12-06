@@ -1,0 +1,199 @@
+{
+ "note": "EXPLORATORY, post-hoc, test data; point estimates only",
+ "n_test": 4836,
+ "n_novel_only": 303,
+ "routers": {
+  "confidence": {
+   "0.05": {
+    "novel_only_escalated": 159,
+    "ap_all": 0.11544128178420507,
+    "ap_excluding_novel_only": 0.06976255024868425
+   },
+   "0.10": {
+    "novel_only_escalated": 194,
+    "ap_all": 0.17538730203521025,
+    "ap_excluding_novel_only": 0.11360183026113291
+   },
+   "0.20": {
+    "novel_only_escalated": 222,
+    "ap_all": 0.2605999957953265,
+    "ap_excluding_novel_only": 0.19462927320098297
+   },
+   "0.30": {
+    "novel_only_escalated": 233,
+    "ap_all": 0.33365186015662834,
+    "ap_excluding_novel_only": 0.27438719554725927
+   },
+   "0.50": {
+    "novel_only_escalated": 256,
+    "ap_all": 0.46980978370864823,
+    "ap_excluding_novel_only": 0.42089687751005866
+   },
+   "0.75": {
+    "novel_only_escalated": 282,
+    "ap_all": 0.6147659236190629,
+    "ap_excluding_novel_only": 0.58773495349651
+   }
+  },
+  "+novelty": {
+   "0.05": {
+    "novel_only_escalated": 94,
+    "ap_all": 0.08829939771446142,
+    "ap_excluding_novel_only": 0.08239576669440794
+   },
+   "0.10": {
+    "novel_only_escalated": 132,
+    "ap_all": 0.15071934049251504,
+    "ap_excluding_novel_only": 0.13052853935723108
+   },
+   "0.20": {
+    "novel_only_escalated": 186,
+    "ap_all": 0.2539624202007437,
+    "ap_excluding_novel_only": 0.2280528916849415
+   },
+   "0.30": {
+    "novel_only_escalated": 210,
+    "ap_all": 0.3544480878614948,
+    "ap_excluding_novel_only": 0.32936352660193674
+   },
+   "0.50": {
+    "novel_only_escalated": 253,
+    "ap_all": 0.5022125594567124,
+    "ap_excluding_novel_only": 0.48188891219369384
+   },
+   "0.75": {
+    "novel_only_escalated": 291,
+    "ap_all": 0.6605956408777768,
+    "ap_excluding_novel_only": 0.6287528334919142
+   }
+  },
+  "novelty": {
+   "0.05": {
+    "novel_only_escalated": 160,
+    "ap_all": 0.11036934169735871,
+    "ap_excluding_novel_only": 0.08690665948158034
+   },
+   "0.10": {
+    "novel_only_escalated": 212,
+    "ap_all": 0.18944517342233191,
+    "ap_excluding_novel_only": 0.15051863228304874
+   },
+   "0.20": {
+    "novel_only_escalated": 242,
+    "ap_all": 0.2855030121192527,
+    "ap_excluding_novel_only": 0.2570591866279612
+   },
+   "0.30": {
+    "novel_only_escalated": 258,
+    "ap_all": 0.3742502098338479,
+    "ap_excluding_novel_only": 0.33385617383342486
+   },
+   "0.50": {
+    "novel_only_escalated": 278,
+    "ap_all": 0.49845012506529035,
+    "ap_excluding_novel_only": 0.4623163711129558
+   },
+   "0.75": {
+    "novel_only_escalated": 295,
+    "ap_all": 0.6366045357133695,
+    "ap_excluding_novel_only": 0.6119972622096432
+   }
+  },
+  "e1_base_mismatch": {
+   "0.05": {
+    "novel_only_escalated": 23,
+    "ap_all": 0.08807886779822396,
+    "ap_excluding_novel_only": 0.10106250786096596
+   },
+   "0.10": {
+    "novel_only_escalated": 57,
+    "ap_all": 0.14575946044048227,
+    "ap_excluding_novel_only": 0.1558721276617555
+   },
+   "0.20": {
+    "novel_only_escalated": 121,
+    "ap_all": 0.2725667312938529,
+    "ap_excluding_novel_only": 0.2810485204461309
+   },
+   "0.30": {
+    "novel_only_escalated": 191,
+    "ap_all": 0.39110266882776623,
+    "ap_excluding_novel_only": 0.3863807242541208
+   },
+   "0.50": {
+    "novel_only_escalated": 271,
+    "ap_all": 0.5711842316283547,
+    "ap_excluding_novel_only": 0.562290795177935
+   },
+   "0.75": {
+    "novel_only_escalated": 301,
+    "ap_all": 0.6976433804635165,
+    "ap_excluding_novel_only": 0.6793952301379954
+   }
+  },
+  "count_fewest_first": {
+   "0.05": {
+    "novel_only_escalated": 130,
+    "ap_all": 0.09112945287296123,
+    "ap_excluding_novel_only": 0.03836548014663058
+   },
+   "0.10": {
+    "novel_only_escalated": 157,
+    "ap_all": 0.13574516470226977,
+    "ap_excluding_novel_only": 0.06822504232642253
+   },
+   "0.20": {
+    "novel_only_escalated": 223,
+    "ap_all": 0.201594806257521,
+    "ap_excluding_novel_only": 0.13531140311351597
+   },
+   "0.30": {
+    "novel_only_escalated": 253,
+    "ap_all": 0.26628774500423835,
+    "ap_excluding_novel_only": 0.20758377457148283
+   },
+   "0.50": {
+    "novel_only_escalated": 294,
+    "ap_all": 0.3976893700508639,
+    "ap_excluding_novel_only": 0.33334227397431365
+   },
+   "0.75": {
+    "novel_only_escalated": 301,
+    "ap_all": 0.5498854103778354,
+    "ap_excluding_novel_only": 0.523163572278287
+   }
+  },
+  "random": {
+   "0.05": {
+    "novel_only_escalated": 13.2,
+    "ap_all": 0.04079860433410391,
+    "ap_excluding_novel_only": 0.03950198506184157
+   },
+   "0.10": {
+    "novel_only_escalated": 27.45,
+    "ap_all": 0.07776727750093762,
+    "ap_excluding_novel_only": 0.07533239574039129
+   },
+   "0.20": {
+    "novel_only_escalated": 58.4,
+    "ap_all": 0.15218664418990166,
+    "ap_excluding_novel_only": 0.15047901102048156
+   },
+   "0.30": {
+    "novel_only_escalated": 88.6,
+    "ap_all": 0.22390854108284586,
+    "ap_excluding_novel_only": 0.2203511237618634
+   },
+   "0.50": {
+    "novel_only_escalated": 148.75,
+    "ap_all": 0.37081952443510885,
+    "ap_excluding_novel_only": 0.35949312818355345
+   },
+   "0.75": {
+    "novel_only_escalated": 227.4,
+    "ap_all": 0.5543123486351639,
+    "ap_excluding_novel_only": 0.5360871289974216
+   }
+  }
+ }
+}
